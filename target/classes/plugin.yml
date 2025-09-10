@@ -1,0 +1,6 @@
+name: CommandDebugger
+version: 1.0
+main: com.example.commanddebugger.CommandDebugger
+api-version: '1.21'
+author: Jules
+description: Helps debug commands from datapacks by logging them for OPs.
